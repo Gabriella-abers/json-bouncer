@@ -1,1 +1,25 @@
+test_accept_booking_high_phone (test_dfa.TestJsonBouncer.test_accept_booking_high_phone) ... ok
+test_accept_booking_normal_email (test_dfa.TestJsonBouncer.test_accept_booking_normal_email) ... ok
+test_accept_support_high_phone (test_dfa.TestJsonBouncer.test_accept_support_high_phone) ... ok
+test_accept_support_normal_email (test_dfa.TestJsonBouncer.test_accept_support_normal_email) ... ok
+test_accept_with_extra_whitespace (test_dfa.TestJsonBouncer.test_accept_with_extra_whitespace) ... ok
+test_invalid_input_finishes_in_trap_state (test_dfa.TestJsonBouncer.test_invalid_input_finishes_in_trap_state) ... ok
+test_only_q3_is_accepting (test_dfa.TestJsonBouncer.test_only_q3_is_accepting) ... ok
+test_reject_empty_input (test_dfa.TestJsonBouncer.test_reject_empty_input) ... ok
+test_reject_extra_contact (test_dfa.TestJsonBouncer.test_reject_extra_contact) ... ok
+test_reject_missing_contact (test_dfa.TestJsonBouncer.test_reject_missing_contact) ... ok
+test_reject_missing_priority (test_dfa.TestJsonBouncer.test_reject_missing_priority) ... ok
+test_reject_priority_only (test_dfa.TestJsonBouncer.test_reject_priority_only) ... ok
+test_reject_repeated_intent (test_dfa.TestJsonBouncer.test_reject_repeated_intent) ... ok
+test_reject_repeated_priority (test_dfa.TestJsonBouncer.test_reject_repeated_priority) ... ok
+test_reject_symbol_after_complete_record (test_dfa.TestJsonBouncer.test_reject_symbol_after_complete_record) ... ok
+test_reject_unknown_symbol (test_dfa.TestJsonBouncer.test_reject_unknown_symbol) ... ok
+test_reject_wrong_order (test_dfa.TestJsonBouncer.test_reject_wrong_order) ... ok
+test_transition_function_is_total (test_dfa.TestJsonBouncer.test_transition_function_is_total) ... ok
+test_trap_state_loops_for_every_symbol (test_dfa.TestJsonBouncer.test_trap_state_loops_for_every_symbol) ... ok
+test_valid_input_finishes_in_accepting_state (test_dfa.TestJsonBouncer.test_valid_input_finishes_in_accepting_state) ... ok
 
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK
