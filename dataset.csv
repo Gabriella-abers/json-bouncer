@@ -1,0 +1,31 @@
+event_id,scenario,sequence,expected
+1,New account request,I_B P_N C_E,ACCEPT
+2,Password reset,I_B P_H C_P,ACCEPT
+3,Profile update,I_S P_N C_E,ACCEPT
+4,Support request,I_S P_H C_P,ACCEPT
+5,Account inquiry,I_B P_H C_E,ACCEPT
+6,Service request,I_S P_N C_P,ACCEPT
+7,Contact update,I_B P_N C_P,ACCEPT
+8,Priority support,I_S P_H C_E,ACCEPT
+9,Login assistance,I_B P_N C_E,ACCEPT
+10,Customer inquiry,I_S P_H C_P,ACCEPT
+11,Missing intent,P_N C_E,REJECT
+12,Missing priority,I_B C_E,REJECT
+13,Missing contact,I_B P_N,REJECT
+14,Wrong order,P_N I_B C_E,REJECT
+15,Wrong order,C_E I_B P_N,REJECT
+16,Repeated intent,I_B I_S P_N C_E,REJECT
+17,Repeated priority,I_B P_N P_H C_E,REJECT
+18,Repeated contact,I_B P_N C_E C_P,REJECT
+19,Extra intent,I_B P_N C_E I_S,REJECT
+20,Extra priority,I_B P_N C_E P_H,REJECT
+21,Extra contact,I_B P_N C_E C_P,REJECT
+22,Only intent,I_B,REJECT
+23,Only priority,P_H,REJECT
+24,Only contact,C_P,REJECT
+25,Empty sequence,EMPTY,REJECT
+26,Priority first,P_H I_S C_P,REJECT
+27,Contact first,C_P P_N I_B,REJECT
+28,Intent after priority,I_B P_N I_S C_E,REJECT
+29,Two symbols,I_S P_H,REJECT
+30,Four symbols,I_S P_H C_E I_B,REJECT
