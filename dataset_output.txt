@@ -1,0 +1,184 @@
+Event 1: New account request
+  Input: I_B P_N C_E
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 2: Password reset
+  Input: I_B P_H C_P
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 3: Profile update
+  Input: I_S P_N C_E
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 4: Support request
+  Input: I_S P_H C_P
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 5: Account inquiry
+  Input: I_B P_H C_E
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 6: Service request
+  Input: I_S P_N C_P
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 7: Contact update
+  Input: I_B P_N C_P
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 8: Priority support
+  Input: I_S P_H C_E
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 9: Login assistance
+  Input: I_B P_N C_E
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 10: Customer inquiry
+  Input: I_S P_H C_P
+  State trace: q0 -> q1 -> q2 -> q3
+  Expected: ACCEPT | Actual: ACCEPT
+  Result: PASS
+
+Event 11: Missing intent
+  Input: P_N C_E
+  State trace: q0 -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 12: Missing priority
+  Input: I_B C_E
+  State trace: q0 -> q1 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 13: Missing contact
+  Input: I_B P_N
+  State trace: q0 -> q1 -> q2
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 14: Wrong order
+  Input: P_N I_B C_E
+  State trace: q0 -> qdead -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 15: Wrong order
+  Input: C_E I_B P_N
+  State trace: q0 -> qdead -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 16: Repeated intent
+  Input: I_B I_S P_N C_E
+  State trace: q0 -> q1 -> qdead -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 17: Repeated priority
+  Input: I_B P_N P_H C_E
+  State trace: q0 -> q1 -> q2 -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 18: Repeated contact
+  Input: I_B P_N C_E C_P
+  State trace: q0 -> q1 -> q2 -> q3 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 19: Extra intent
+  Input: I_B P_N C_E I_S
+  State trace: q0 -> q1 -> q2 -> q3 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 20: Extra priority
+  Input: I_B P_N C_E P_H
+  State trace: q0 -> q1 -> q2 -> q3 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 21: Extra contact
+  Input: I_B P_N C_E C_P
+  State trace: q0 -> q1 -> q2 -> q3 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 22: Only intent
+  Input: I_B
+  State trace: q0 -> q1
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 23: Only priority
+  Input: P_H
+  State trace: q0 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 24: Only contact
+  Input: C_P
+  State trace: q0 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 25: Empty sequence
+  Input: <empty>
+  State trace: q0
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 26: Priority first
+  Input: P_H I_S C_P
+  State trace: q0 -> qdead -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 27: Contact first
+  Input: C_P P_N I_B
+  State trace: q0 -> qdead -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 28: Intent after priority
+  Input: I_B P_N I_S C_E
+  State trace: q0 -> q1 -> q2 -> qdead -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 29: Two symbols
+  Input: I_S P_H
+  State trace: q0 -> q1 -> q2
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+Event 30: Four symbols
+  Input: I_S P_H C_E I_B
+  State trace: q0 -> q1 -> q2 -> q3 -> qdead
+  Expected: REJECT | Actual: REJECT
+  Result: PASS
+
+DATASET SUMMARY
+Accepted: 10
+Rejected: 20
+Total: 30
