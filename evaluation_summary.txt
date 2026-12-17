@@ -1,0 +1,28 @@
+Loading model...
+Loading GPT-2...
+Running trial 1/20
+Running trial 2/20
+Running trial 3/20
+Running trial 4/20
+Running trial 5/20
+Running trial 6/20
+Running trial 7/20
+Running trial 8/20
+Running trial 9/20
+Running trial 10/20
+Running trial 11/20
+Running trial 12/20
+Running trial 13/20
+Running trial 14/20
+Running trial 15/20
+Running trial 16/20
+Running trial 17/20
+Running trial 18/20
+Running trial 19/20
+Running trial 20/20
+
+===== EVALUATION SUMMARY =====
+Trials: 20
+Unconstrained valid: 0/20 (0.0%)
+Constrained valid: 20/20 (100.0%)
+Detailed results saved to evaluation_results.csv
