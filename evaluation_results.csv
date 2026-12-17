@@ -1,0 +1,123 @@
+trial,unconstrained_valid,constrained_valid,unconstrained_output,constrained_output
+1,False,True,"Create a customer support JSON record:
+
+{ ""data"" : { ""id"" : ""4f6c7d-14b7-a5c1-9a45-9b5c79f08c5a7a"" } }
+
+The JSON will display the customer support ID number in the form of a string:
+
+{ ""id"" : ""4f6c7d-14b7-a5c1-9a45-9b5c79f","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+2,False,True,"Create a customer support JSON record:
+
+{ ""data"" : { ""id"" : ""45851712"", ""data"" : { ""name"" : ""Joe"" }, ""description"" : ""Hello World"", ""page_page"" : ""Hello World"" , ""page_page_title"" : ""Hello World"" , ""page_page_description"" : ""Hello World"" } }
+
+If you want the response, press the R button as usual. If the response is a plain HTTP response","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+3,False,True,"Create a customer support JSON record: @Request(""methods/get-customer"", string( ""username"" ));
+
+When the response body contains a request body, the response body is passed to the response body. If no response body is present, the response body is passed to the response body.
+
+Response body
+
+In the following examples, each request body contains one or more request bodies.
+
+@Request(""methods/get-customer"", string( ""username"" )); @Request(""methods","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+4,False,True,"Create a customer support JSON record: JSON
+
+Example:
+
+{ ""client_id"": ""7b95e56b-b1b4-11e6-f9fc-7b6b64e9cef"", ""name"": ""John Doe"", ""email"": ""john@dinner.com"" }, { ""client_id"": ""7b95e56b-b1b4-11e6-f9fc-7b6b64e9cef"",","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+5,False,True,"Create a customer support JSON record: $json = get_customer_support.json($name, $email, $url, $token, $url_hash) $token = $json.replace(/\/([^\]|\\).+)/g.replace('\.\d', $token) $url_hash = $json.split(/\d+(?:\.(?:\[\])\$)/g.replace('\.\d', $url_hash) $token","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+6,False,True,"Create a customer support JSON record:
+
+{ ""id"": ""6bf6a5df-b1b0-4d31-b5e2-e11c6d2c9b9a"", ""path"": ""https://api.com/users/6bf6a5df-b1b0-4d31-b5e2-e11c6d2c9b9a/users"", ""name"": ""Lobby"", ""description"": ""Get all","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+7,False,True,"Create a customer support JSON record:
+
+{ ""name"" : ""Customer Support""}
+
+And then create their account and make sure you have all your passwords and have all your key.
+
+Once you have all your key, you can use that with the REST API.
+
+We can also create our own HTTP request using POST:
+
+{ ""method"" : ""GET"", ""response"" : { ""body"" : { ""type"" : ""text/plain"", ""headers"" : [ ""Content-","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+8,False,True,"Create a customer support JSON record: { ""name"": ""RPC Server"", ""email"": ""RPC_USER@localhost"", ""location"": ""RPC_LOCATION"", ""country"": ""US"", ""port"": ""8777"", ""phoneNumber"": ""2473802590"" }, { ""name"": ""GPO"", ""email"": ""GPO@example.com"", ""location"": ""GPO_LOCATION"", ""country"": ""GB"", ""port"": ""8777"", ""phoneNumber","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+9,False,True,"Create a customer support JSON record:
+
+{ ""product"": { ""productName"": ""My Music"", ""productType"": ""Music"", ""id"": 1, ""status"": 200, ""title"": ""Customer Support Response"",""addToUrl"": ""http://api.music.com/api/v1/music/1/"" } }
+
+Sample response:
+
+{ ""product"": { ""productName"": ""My Music"", ""productType"": ""Music"", ""id"": 1, ""status"": 200","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+10,False,True,"Create a customer support JSON record:
+
+import os import json import json.loads import log import json._ import log.from_json('#json/{owner}') print(""{owner} -{message}"", username, password) print(""{message} -{message} is a password"")
+
+The JSON object will be stored as the user's user account (or username) in JSON format. In case the username is not an integer, and the message is not an integer, the message will be trunc","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+11,False,True,"Create a customer support JSON record:
+
+If you don't have data to store that data with, you can use this API:
+
+$api = get-customer-data @api
+
+The JSON of the customer support record needs to be retrieved by the application.
+
+Getting an API call for a customer support JSON record
+
+For more information about getting a customer support JSON record, see the API documentation.
+
+Creating Customer Support JSON Record
+
+If you don't have data to store that data with","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+12,False,True,"Create a customer support JSON record:
+
+{ ""name"": ""Laurie"", ""email"": ""laurie@cannabar.com"", ""mobile"": { ""phone"": ""678-856-9123"", ""email"": ""laurie@cannabar.com"", ""mobile"": { ""phone"": ""678-856-9123"", ""email"": ""laurie@cannabar.com"", ""mobile"": { ""phone"": ""678-856","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+13,False,True,"Create a customer support JSON record:
+
+{ ""name"":""John"", ""email"":""james@newjames.com"", ""birthdate"":""2018-09-28T17:34:47+0000"", ""email"":""james@newjames.com"" }
+
+Here's a sample JSON string for each customer who has the same name as the newjames.com customer:
+
+{ ""name"":""Katelynn"", ""email"":""katelynn@newjames.com"", ""","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+14,False,True,"Create a customer support JSON record:
+
+{""id"":12345,""title"":""Your Customer Support JSON API Sample"",""status"":""1"",""code"":""01""},""error"":""404"",""code"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404"",""error"":""404","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+15,False,True,"Create a customer support JSON record:
+
+{ ""name"": ""MyStore"", ""address"": ""12.0.0.1"" }
+
+The CustomerController class is used to create the JSON data structure within a JSON-RPC endpoint.
+
+The CustomerController class is used to create the Customer object:
+
+@Model public CustomerController() { return new Customer(this.name, this.address, this.street_number); }
+
+The Customer object is used to create the customer data:","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+16,False,True,"Create a customer support JSON record:
+
+{ ""id"": 0, ""name"": ""Bob"" }
+
+The following code will show the results from using the following format:
+
+{ ""id"": 0, ""name"": ""Bob"" }
+
+If you're running an Express server, you'll see something similar in your code. It's probably because you use a different kind of JSON file. The same code will get parsed by Express on your Rails server.
+
+Why is Express more effective?
+
+","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+17,False,True,"Create a customer support JSON record:
+
+{ ""type"": ""product"", ""name"": ""Product"",""type"": ""Product""}
+
+Example
+
+var r = new Product ({ ""name"": ""XS"", ""description"": ""New Web Application"", ""value"": ""1"", ""content"": ""Microsoft Excel"",""version"": ""5.0.0"", ""description"": ""Updated for Windows 7 Pro"", ""date"": ""2017-01-21T18:00:00Z"", ""description"": ""X","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+18,False,True,"Create a customer support JSON record:
+
+{ ""name"" : ""Esteemed"" , ""email"" : ""_Mister_The_Puppet"" , ""description"" : ""Esteemed"" , ""status"" : ""started"" , ""request"" : """" , ""status"" : ""received"" , ""message"" : ""Created a customer support JSON record. Send it to your customer support."" , ""created_at"" : ""2012-07-28T12:22:30Z"" }","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+19,False,True,"Create a customer support JSON record:
+
+{ ""request"": ""Hello, { ""message"": ""Hello, { ""address"": ""MyApp"", ""provider"": ""MyApp"", ""provider-data"": ""YourAppProvider"", ""provider-redirect"": ""https://github.com/XAML-API/MyApp/blob/master/xamml/MyAppProvider.xml"", ""provider"": ""MyApp"", ""provider-redirect"": ""https://github","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
+20,False,True,"Create a customer support JSON record:
+
+{""id"":3,""id"":8,""url"":""https://i.ytimg.com/vi/WZ5qT6jX7Lg8/maxresdefault.jpg"",""title"":""Download"",""type"":""application/json""}],""settings"":{""userAgent"":""Gecko"",""userName"":""Gecko""}, { ""id"":3,""id"":18,""url"":""https://i.ytimg.com/vi/WZ5qT6jX7L","{""intent"":""technical"",""priority"":""high"",""contact"":""email""}"
