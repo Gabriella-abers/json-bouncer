@@ -1,39 +1,17 @@
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
+from dfa import (
+    JSON_VALID_OUTPUTS as VALID_OUTPUTS,
+    is_valid_json_prefix as is_valid_prefix,
+    is_complete_json as is_complete
+)
 # --------------------------------------------------
 # JSON BOUNCER: TOKEN-LEVEL CONSTRAINED DECODING
 # --------------------------------------------------
 
 MODEL_NAME = "gpt2"
 MAX_NEW_TOKENS = 100
-
-# The permitted JSON records.
-INTENTS = ["billing", "technical"]
-PRIORITIES = ["normal", "high"]
-CONTACTS = ["email", "phone"]
-
-VALID_OUTPUTS = [
-    (
-        '{"intent":"' + intent +
-        '","priority":"' + priority +
-        '","contact":"' + contact + '"}'
-    )
-    for intent in INTENTS
-    for priority in PRIORITIES
-    for contact in CONTACTS
-]
-
-
-def is_valid_prefix(text):
-    """Return True if text can still become a valid JSON record."""
-    return any(output.startswith(text) for output in VALID_OUTPUTS)
-
-
-def is_complete(text):
-    """Return True if text is one of the complete permitted records."""
-    return text in VALID_OUTPUTS
-
 
 def load_model():
     print("Loading GPT-2...")

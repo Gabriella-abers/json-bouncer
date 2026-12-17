@@ -5,19 +5,13 @@ UNCONSTRAINED GENERATION
 =======================================================
 Create a customer support JSON record:
 
-{ "productId": "938-2323" }
+{ "id": "2" , "description": "Customer Support Request with JSON, Content Type" }
 
-Now that you have a product ID and a customer support JSON, you can retrieve and use the rest of the product identifier at the page.
+If we have a Customer Support Response and a Customer Support Response object for the previous command, we can use the "GET" command to see if we have a record in the database:
 
-You can also use URL syntax to create URL's on the dashboard.
+{ "id": "2" , "desc": { "name": "Customer Support Response" } }
 
-We will create two files:
-
-/dev/api/products_id
-
-We will create two data files for the order and the pricing.
-
-/dev/api
+This is actually a very good approach for a customer support
 
 =======================================================
 CONSTRAINED GENERATION
@@ -62,19 +56,13 @@ RESULTS
 Unconstrained output:
 Create a customer support JSON record:
 
-{ "productId": "938-2323" }
+{ "id": "2" , "description": "Customer Support Request with JSON, Content Type" }
 
-Now that you have a product ID and a customer support JSON, you can retrieve and use the rest of the product identifier at the page.
+If we have a Customer Support Response and a Customer Support Response object for the previous command, we can use the "GET" command to see if we have a record in the database:
 
-You can also use URL syntax to create URL's on the dashboard.
+{ "id": "2" , "desc": { "name": "Customer Support Response" } }
 
-We will create two files:
-
-/dev/api/products_id
-
-We will create two data files for the order and the pricing.
-
-/dev/api
+This is actually a very good approach for a customer support
 
 Constrained output:
 {"intent":"technical","priority":"high","contact":"email"}

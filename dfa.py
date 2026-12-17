@@ -1,4 +1,3 @@
-"""Five-state DFA for the CSC 212 JSON Bouncer project."""
 import argparse
 
 INTENTS = {"I_B", "I_S"}
@@ -45,3 +44,79 @@ if __name__ == "__main__":
     parser.add_argument("symbols", nargs="*", help="Example: I_B P_N C_E")
     args = parser.parse_args()
     print(explain(args.symbols))
+
+# --------------------------------------------------
+# EXPLICIT CHARACTER-LEVEL DFA FOR THE JSON FORMAT
+# --------------------------------------------------
+
+JSON_INTENTS = ["billing", "technical"]
+JSON_PRIORITIES = ["normal", "high"]
+JSON_CONTACTS = ["email", "phone"]
+
+JSON_VALID_OUTPUTS = [
+    (
+        '{"intent":"' + intent +
+        '","priority":"' + priority +
+        '","contact":"' + contact + '"}'
+    )
+    for intent in JSON_INTENTS
+    for priority in JSON_PRIORITIES
+    for contact in JSON_CONTACTS
+]
+
+JSON_DEAD = "JSON_DEAD"
+
+# Every prefix of every permitted JSON record is a DFA state.
+JSON_STATES = {""}
+for output in JSON_VALID_OUTPUTS:
+    for i in range(1, len(output) + 1):
+        JSON_STATES.add(output[:i])
+
+JSON_ALPHABET = set("".join(JSON_VALID_OUTPUTS))
+JSON_ACCEPTING = set(JSON_VALID_OUTPUTS)
+
+# Build the transition function.
+JSON_TRANSITIONS = {}
+
+for state in JSON_STATES:
+    for symbol in JSON_ALPHABET:
+        candidate = state + symbol
+
+        if candidate in JSON_STATES:
+            JSON_TRANSITIONS[(state, symbol)] = candidate
+        else:
+            JSON_TRANSITIONS[(state, symbol)] = JSON_DEAD
+
+# The dead state loops to itself for every alphabet character.
+for symbol in JSON_ALPHABET:
+    JSON_TRANSITIONS[(JSON_DEAD, symbol)] = JSON_DEAD
+
+JSON_STATES.add(JSON_DEAD)
+
+
+def run_json_dfa(text):
+    """Return (accepted, final_state) for a JSON character sequence."""
+    state = ""
+
+    for character in text:
+        state = JSON_TRANSITIONS.get(
+            (state, character),
+            JSON_DEAD
+        )
+
+        if state == JSON_DEAD:
+            return False, JSON_DEAD
+
+    return state in JSON_ACCEPTING, state
+
+
+def is_valid_json_prefix(text):
+    """True when text is a prefix of at least one permitted JSON record."""
+    _, state = run_json_dfa(text)
+    return state != JSON_DEAD
+
+
+def is_complete_json(text):
+    """True only when text is one of the eight complete JSON records."""
+    accepted, _ = run_json_dfa(text)
+    return accepted
