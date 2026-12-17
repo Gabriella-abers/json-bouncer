@@ -1,0 +1,82 @@
+Loading GPT-2...
+
+=======================================================
+UNCONSTRAINED GENERATION
+=======================================================
+Create a customer support JSON record:
+
+{ "productId": "938-2323" }
+
+Now that you have a product ID and a customer support JSON, you can retrieve and use the rest of the product identifier at the page.
+
+You can also use URL syntax to create URL's on the dashboard.
+
+We will create two files:
+
+/dev/api/products_id
+
+We will create two data files for the order and the pricing.
+
+/dev/api
+
+=======================================================
+CONSTRAINED GENERATION
+=======================================================
+Step 1: {
+Step 2: {"
+Step 3: {"in
+Step 4: {"int
+Step 5: {"intent
+Step 6: {"intent"
+Step 7: {"intent":"
+Step 8: {"intent":"t
+Step 9: {"intent":"tec
+Step 10: {"intent":"tech
+Step 11: {"intent":"techni
+Step 12: {"intent":"technic
+Step 13: {"intent":"technical
+Step 14: {"intent":"technical",
+Step 15: {"intent":"technical","
+Step 16: {"intent":"technical","priority
+Step 17: {"intent":"technical","priority"
+Step 18: {"intent":"technical","priority":"
+Step 19: {"intent":"technical","priority":"high
+Step 20: {"intent":"technical","priority":"high",
+Step 21: {"intent":"technical","priority":"high","
+Step 22: {"intent":"technical","priority":"high","c
+Step 23: {"intent":"technical","priority":"high","con
+Step 24: {"intent":"technical","priority":"high","cont
+Step 25: {"intent":"technical","priority":"high","contact
+Step 26: {"intent":"technical","priority":"high","contact"
+Step 27: {"intent":"technical","priority":"high","contact":"
+Step 28: {"intent":"technical","priority":"high","contact":"e
+Step 29: {"intent":"technical","priority":"high","contact":"ema
+Step 30: {"intent":"technical","priority":"high","contact":"emai
+Step 31: {"intent":"technical","priority":"high","contact":"email
+Step 32: {"intent":"technical","priority":"high","contact":"email"
+Step 33: {"intent":"technical","priority":"high","contact":"email"}
+
+=======================================================
+RESULTS
+=======================================================
+Unconstrained output:
+Create a customer support JSON record:
+
+{ "productId": "938-2323" }
+
+Now that you have a product ID and a customer support JSON, you can retrieve and use the rest of the product identifier at the page.
+
+You can also use URL syntax to create URL's on the dashboard.
+
+We will create two files:
+
+/dev/api/products_id
+
+We will create two data files for the order and the pricing.
+
+/dev/api
+
+Constrained output:
+{"intent":"technical","priority":"high","contact":"email"}
+
+Constrained output valid: True
